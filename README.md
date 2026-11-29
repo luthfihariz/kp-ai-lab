@@ -33,7 +33,7 @@ This repo is a pnpm workspace run by Turborepo.
 | Node.js | 20.19 or newer | `node -v` |
 | pnpm | 10.6 | `corepack enable && corepack prepare pnpm@10.6.0 --activate`, then `pnpm -v` |
 | Docker | Desktop or Engine, with Compose | `docker compose version` |
-| Cursor | 2.4 or newer (skills, subagents, hooks) | Signed in, Agent replies |
+| Cursor | 3.0 or newer (skills, subagents, hooks) | Signed in, Agent replies |
 
 Free ports: 5499 (Postgres), 8080 (API), 5173 (web), 4010 (mock). First setup downloads packages, a Chromium build and the `postgres:16` image, so it needs internet. Data roles use `psql`; without it, `docker compose exec db psql -U lab -d lab` works too.
 
