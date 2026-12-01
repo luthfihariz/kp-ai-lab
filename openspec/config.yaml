@@ -1,4 +1,14 @@
 schema: spec-driven
+rules:
+  tasks:
+    - Group tasks by file area
+    - Start each group with "Depends on:" another group or "none"
+  design:
+    - Name shared functions, files, fields
+operations:
+  apply:
+    guidance:
+    - Run "Depends on none" groups as parallel subagents
 
 # Project context (optional)
 # Add only constraints that should guide OpenSpec artifacts and workflows.

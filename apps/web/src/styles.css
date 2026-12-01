@@ -140,6 +140,55 @@ th {
   color: #9b1c1c;
 }
 
+.breakdown {
+  background: #fff;
+  border-radius: 6px;
+  margin-top: 16px;
+}
+
+.breakdown ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.breakdown-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 16px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.breakdown-row.total {
+  font-weight: 700;
+  border-top: 1px solid #1f2559;
+}
+
+.skeleton {
+  display: block;
+  height: 16px;
+  width: 100%;
+  border-radius: 4px;
+  background: #eeeeee;
+}
+
+.va-card {
+  background: #fff;
+  border-radius: 6px;
+  margin-top: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
 .hint,
 .placeholder {
   color: #5a607f;

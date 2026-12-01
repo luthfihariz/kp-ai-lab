@@ -19,6 +19,24 @@ export function formatDate(isoDate: string): string {
   return shortDate.format(new Date(isoDate));
 }
 
+const wibClock = new Intl.DateTimeFormat("en-GB", {
+  hour: "2-digit",
+  minute: "2-digit",
+  hourCycle: "h23",
+  timeZone: "Asia/Jakarta",
+});
+
+export function maskAccount(bankAccountNumber: string): string {
+  return `****${bankAccountNumber.slice(-4)}`;
+}
+
+export function formatTimeWib(validUntil: string): string {
+  const parts = wibClock.formatToParts(new Date(validUntil));
+  const hour = parts.find((part) => part.type === "hour")?.value ?? "";
+  const minute = parts.find((part) => part.type === "minute")?.value ?? "";
+  return `${hour}:${minute}`;
+}
+
 export const loanStatusLabel: Record<string, string> = {
   ACTIVE: "Aktif",
   PAID_OFF: "Lunas",
